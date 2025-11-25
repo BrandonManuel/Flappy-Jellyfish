@@ -131,12 +131,12 @@ TextureImporter:
       name: jellyfish_sprite_sheet_0
       rect:
         serializedVersion: 2
-        x: 74
+        x: 59
         y: 379
-        width: 182
+        width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +153,12 @@ TextureImporter:
       name: jellyfish_sprite_sheet_1
       rect:
         serializedVersion: 2
-        x: 394
+        x: 379
         y: 379
-        width: 182
+        width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -180,7 +180,7 @@ TextureImporter:
         width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -197,12 +197,12 @@ TextureImporter:
       name: jellyfish_sprite_sheet_3
       rect:
         serializedVersion: 2
-        x: 74
+        x: 59
         y: 59
-        width: 182
+        width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -219,12 +219,12 @@ TextureImporter:
       name: jellyfish_sprite_sheet_4
       rect:
         serializedVersion: 2
-        x: 394
+        x: 379
         y: 59
-        width: 182
+        width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -241,12 +241,12 @@ TextureImporter:
       name: jellyfish_sprite_sheet_5
       rect:
         serializedVersion: 2
-        x: 714
+        x: 699
         y: 59
-        width: 182
+        width: 197
         height: 227
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -263,7 +263,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: acffe15d396dc814aafb7bcc9da9f5af
     internalID: 0
     vertices: []
     indices: 
