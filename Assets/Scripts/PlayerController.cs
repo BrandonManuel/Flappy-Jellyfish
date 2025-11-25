@@ -35,4 +35,9 @@ public class PlayerController : MonoBehaviour
             animator.SetBool("isSwimming", false);
         }
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        print("Collision!");
+    }
 }
